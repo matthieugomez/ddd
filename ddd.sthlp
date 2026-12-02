@@ -273,7 +273,7 @@ To draw markets instead, give each drawn market, and each of its firms, its own 
 {title:References}
 
 {pstd}
-Gomez, Matthieu. "The Micro Origins of Aggregate Trends: Drift, Displacement, and Demography."
+Gomez, Matthieu. "What Moves Distributional Statistics? Drift, Displacement, and Demography."
 {browse "http://www.matthieugomez.com/files/ddd.pdf"}
 
 

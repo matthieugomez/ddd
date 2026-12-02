@@ -1,6 +1,6 @@
 * version 0.3.0, November 2026
 * Decompose the change in a distributional statistic into drift, displacement, and demography
-* (Gomez, "The Micro Origins of Aggregate Trends: Drift, Displacement, and Demography").
+* (Gomez, "What Moves Distributional Statistics? Drift, Displacement, and Demography").
 *
 * Drift is the sum of continuing units' changes times their weights at the start, where a unit's weight is the
 * derivative of the statistic with respect to its position; displacement is the rest of the change among
